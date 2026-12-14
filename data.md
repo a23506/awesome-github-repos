@@ -118,6 +118,7 @@
 - [lza6/Tryingopen-2api](https://github.com/lza6/Tryingopen-2api) - Tryingopen的免费网页对话能力转为本地网关，供给Claude code、codex等使用
 - [almus2zhang/rustdesk](https://github.com/almus2zhang/rustdesk) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 - [Kuddev/pebrel](https://github.com/Kuddev/pebrel) - A fast, GPU-accelerated cross-platform terminal, SSH workspace, and native home for AI CLI workflows, written in Rust.
+- [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 - [Viloze/VFaka](https://github.com/Viloze/VFaka)
 - [DrizzleTime/Skiff](https://github.com/DrizzleTime/Skiff) - Skiff is a local cross-platform disk cleanup tool for inspecting caches, applications, duplicate files, and large files before removal.
 - [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) - An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服
@@ -470,7 +471,6 @@
 ## Fluent
 
 - [janeczku/calibre-web](https://github.com/janeczku/calibre-web) - :books: Web app for browsing, reading and downloading eBooks stored in a Calibre database
-- [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 
 ## JavaScript
 
